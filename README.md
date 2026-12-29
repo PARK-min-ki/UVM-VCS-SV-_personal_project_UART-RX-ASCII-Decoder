@@ -15,7 +15,7 @@ PC 명령 문자(`R` / `C` / `U`)를 UART로 받아 스톱워치 제어 신호�
 
 - **기간**: 2026.11 (발표 2026.11.30)
 - **도구**: SystemVerilog / UVM, Synopsys VCS, Verdi
-- **연관 프로젝트**: [Stopwatch](#) · [UART_FIFO_LoopBack](#https://github.com/PARK-min-ki/Verilog_personal_project_uart_fifo_loopback) 
+- **연관 프로젝트**: [Stopwatch](#) · [UART_FIFO_LoopBack](https://github.com/PARK-min-ki/Verilog_personal_project_uart_fifo_loopback) 
 ---
 
 ## Table of Contents
